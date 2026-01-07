@@ -1,1 +1,3 @@
 Creo el segundo documento
+hago git add
+hago git commit
